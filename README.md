@@ -1,4 +1,4 @@
-<h2>SLW</h2>
+<h2>SGW</h2>
 
 <table >
   <tr>
@@ -19,12 +19,7 @@
   </tr>
 </table>
 
-<a href="https://github.com/Haejnk/">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=Haejnk&theme=transparent" />
-</a>
-<a href="https://github.com/Haejnk/">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=Haejnk&layout=donut&langs_count=8&card_width=320&theme=transparent" />
-</a>
+
 
 
 
